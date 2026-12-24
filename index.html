@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VR-миры</title>
+<meta name="description" content="Игры для VR-шлема, которые запускаются прямо в браузере.">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:#0b1a22;color:#fff}
+body{display:flex;flex-direction:column;min-height:100vh;font-family:Georgia,"Times New Roman",serif}
+main{flex:1;display:flex}
+/* Новая игра: скопируйте блок <a class="g">, поменяйте ссылку, картинку, название и описание */
+.g{position:relative;flex:1 1 0;min-height:360px;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(20px,3.4vw,56px);color:#fff;text-decoration:none;overflow:hidden;transition:flex-grow .45s cubic-bezier(.2,.7,.2,1);isolation:isolate}
+.g img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--p,50%) 50%;z-index:-2}
+.g::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(4,14,18,.9),rgba(4,14,18,.45) 38%,rgba(4,14,18,0) 66%)}
+.g:hover,.g:focus-visible{flex-grow:1.35}
+.g:focus-visible{outline:5px solid #ffd98a;outline-offset:-5px}
+h2{font-weight:400;font-size:clamp(2.2rem,4.6vw,4.4rem);line-height:1;margin:0 0 .7rem;text-wrap:balance}
+p{margin:0 0 1.4rem;font-size:clamp(1.05rem,1.4vw,1.3rem);line-height:1.45;max-width:30rem}
+.go{align-self:flex-start;font-size:1.4rem;padding:1rem 2.2rem;border-radius:12px;background:#ffd98a;color:#1c2413}
+.g:hover .go{background:#fff}
+footer{padding:14px clamp(20px,3.4vw,56px);font-size:1rem;line-height:1.45;color:#d6dfd4}
+@media(max-width:760px){main{flex-direction:column}.g{min-height:46vh}}
+@media(prefers-reduced-motion:reduce){.g{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<a class="g" href="enchanted-forest-vr.html" style="--p:55%"><img src="cover-forest.jpg" alt=""><h2>Зачарованный лес</h2><p>Прогулка, где растения чувствуют время, а под шагами прорастают цветы.</p><span class="go">Войти в лес</span></a>
+<a class="g" href="planovaya-operaciya.html" style="--p:80%"><img src="cover-operation.jpg" alt=""><h2>Плановая операция</h2><p>Вы хирург. Чёрный юмор, мультяшная кровь и громкие крики. Наркоз по желанию.</p><span class="go">Начать операцию</span></a>
+</main>
+<footer>Откройте эту страницу в браузере шлема. Игры работают и на обычном экране.</footer>
+</body>
+</html>
